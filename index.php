@@ -2,7 +2,7 @@
     if(isset($_GET['page']) && !empty($_GET['page'])){
         $page = trim($_GET['page']);
     }else{
-        $page = 'home';
+        $page = 'homes';
     }
 
     $allpages=scandir('controller/');
